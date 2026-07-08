@@ -1,16 +1,60 @@
-## Hi there 👋
+# Hi 👋 I'm Svetlana Novokolsky
 
-<!--
-**LanaNovGit/LanaNovGit** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Senior QA Automation Engineer
 
-Here are some ideas to get you started:
+I have 10+ years of experience building automation frameworks for web, API, and desktop applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently expanding my expertise in **Playwright**, **AI-powered testing**, and modern automation engineering.
+
+---
+
+## 🚀 Tech Stack
+
+### Languages
+- Java
+- C#
+- SQL
+- JavaScript
+
+### Automation
+- Selenium
+- Playwright
+- Appium
+- REST Assured
+- Postman
+
+### CI/CD
+- Azure DevOps
+- Jenkins
+- GitHub Actions
+- Docker
+
+### Databases
+- SQL Server
+- MySQL
+- PostgreSQL
+
+---
+
+## 🌱 Currently Learning
+
+- Playwright
+- AI-assisted Test Automation
+- GitHub Copilot
+- LLM-powered testing
+
+---
+
+## 📂 Featured Projects
+
+- 🚀 Playwright Framework
+- 🤖 AI Test Generator
+- 🌐 Automation Portfolio
+- 🔗 API Testing Framework
+
+---
+
+## 📫 Connect with Me
+
+- LinkedIn: https://linkedin.com/in/svetlana-novokolsky-profile
+
