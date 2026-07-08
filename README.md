@@ -2,7 +2,7 @@
 
 ### Senior QA Automation Engineer
 
-I have 10+ years of experience building automation frameworks for web, API, and desktop applications.
+Senior QA Automation Engineer with 10+ years of experience delivering scalable automation frameworks for web, API, and desktop applications using Java, C#, Selenium, and modern CI/CD practices.
 
 Currently building modern automation solutions with **Playwright**, **AI-powered testing**, and intelligent developer tools.
 
