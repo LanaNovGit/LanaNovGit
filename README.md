@@ -41,6 +41,7 @@ Currently building modern automation solutions with **Playwright**, **AI-powered
 ## 🛠️ Tools & Technologies
 
 ![NUnit](https://img.shields.io/badge/NUnit-25A162?style=for-the-badge)
+![JUnit](https://img.shields.io/badge/JUnit-25A162?style=for-the-badge&logo=junit5&logoColor=white)
 ![TestNG](https://img.shields.io/badge/TestNG-FF6F00?style=for-the-badge)
 ![MSTest](https://img.shields.io/badge/MSTest-5C2D91?style=for-the-badge)
 ![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black)
