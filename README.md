@@ -4,7 +4,7 @@
 
 I have 10+ years of experience building automation frameworks for web, API, and desktop applications.
 
-Currently expanding my expertise in **Playwright**, **AI-powered testing**, and modern automation engineering.
+Currently building modern automation solutions with **Playwright**, **AI-powered testing**, and intelligent developer tools.
 
 ---
 
